@@ -12,6 +12,10 @@ DEFAULT_CONFIG = {
     "search_engine": "baidu",
     "history_file": "scan_history.json",
     "max_history": 100,
+    "debounce_ms": 500,
+    "reconnect_interval_ms": 3000,
+    "max_reconnect_attempts": 5,
+    "auto_reconnect": True,
 }
 
 CONFIG_FILE = "config.json"
